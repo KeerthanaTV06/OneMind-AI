@@ -22,9 +22,9 @@ export async function connectDB() {
 
     await mongoose.connect(mongoUri);
 
-    console.log("✅ MongoDB Connected");
+    console.log("MongoDB Connected");
   } catch (err) {
-    console.error("❌ MongoDB Connection Failed");
+    console.error("MongoDB Connection Failed");
     console.error(err);
     process.exit(1);
   }
